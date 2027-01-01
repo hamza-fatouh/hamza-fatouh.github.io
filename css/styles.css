@@ -423,8 +423,8 @@ td {
 .browser img {
   width: 100%;
   aspect-ratio: 16 / 10;
-  object-fit: cover;
-  object-position: top;
+  object-fit: contain;
+  object-position: top center;
   background: #fff;
 }
 

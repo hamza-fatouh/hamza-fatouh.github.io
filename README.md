@@ -21,5 +21,6 @@ A GitHub Actions workflow is also included at `.github/workflows/pages.yml`. If 
 ## Screenshots
 
 - Public product screenshots were captured from the live sites.
-- Admin dashboard screenshots, when present, come from local runs with dummy data only.
-- Placeholder frames are marked with `TODO` comments in `index.html`.
+- Dr. Cosmo POS and ReplaYa inbox screenshots come from local runs with dummy data only.
+- Clinova uses a live public screenshot. Local admin capture was blocked because the private backend could not be cloned in this environment.
+- Rakli and the school platform use placeholder frames marked with `TODO` comments in `index.html`.
