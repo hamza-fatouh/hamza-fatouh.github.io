@@ -80,7 +80,8 @@ a:hover {
 .skip {
   position: absolute;
   left: 12px;
-  top: -40px;
+  top: 0;
+  transform: translateY(-120%);
   background: var(--navy);
   color: #fff;
   padding: 8px 12px;
@@ -88,6 +89,7 @@ a:hover {
 }
 
 .skip:focus {
+  transform: none;
   top: 12px;
 }
 
@@ -180,6 +182,65 @@ a:hover {
 
 .hero {
   padding: 48px 0 32px;
+}
+
+.hero-grid {
+  display: grid;
+  gap: 28px;
+  align-items: center;
+}
+
+.hero-visual {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+
+.hero-visual .browser {
+  box-shadow: var(--shadow);
+}
+
+.hero-main {
+  grid-column: 1 / -1;
+}
+
+.hero-side,
+.hero-side-2 {
+  display: block;
+}
+
+.gallery-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  padding: 10px 12px 12px;
+  background: #f4f6f8;
+  border-top: 1px solid var(--line);
+}
+
+.gallery-tabs button {
+  border: 1px solid var(--line);
+  background: #fff;
+  color: var(--navy);
+  border-radius: 999px;
+  padding: 6px 10px;
+  font: inherit;
+  font-size: 0.82rem;
+  cursor: pointer;
+}
+
+.gallery-tabs button[aria-pressed="true"] {
+  background: var(--teal);
+  border-color: var(--teal);
+  color: #fff;
+}
+
+.demo-caption {
+  margin: 0;
+  padding: 0 12px 10px;
+  background: #f4f6f8;
+  color: var(--muted);
+  font-size: 0.72rem;
 }
 
 .eyebrow {
@@ -617,6 +678,15 @@ td {
 
   .hero {
     padding-top: 72px;
+  }
+
+  .hero-grid {
+    grid-template-columns: 0.95fr 1.05fr;
+    gap: 36px;
+  }
+
+  h1 {
+    max-width: 14ch;
   }
 
   .contact-panel {

@@ -18,7 +18,7 @@
       property="og:description"
       content="Custom business systems and integrations that fit how your company actually works."
     />
-    <meta property="og:image" content="https://hamza-fatouh.github.io/assets/images/cosmo-pos.webp" />
+    <meta property="og:image" content="https://hamza-fatouh.github.io/assets/images/cosmo-dashboard.webp" />
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content="Hamza Fattouh — Business Systems &amp; Integrations" />
     <meta
@@ -77,20 +77,46 @@
 
     <main id="main">
       <section class="hero" id="top">
-        <div class="wrap">
-          <p class="eyebrow">Hamza Fattouh — Full-Stack Developer &amp; Business Systems Consultant</p>
-          <h1>Custom business systems and integrations that fit how your company actually works</h1>
-          <p class="lead">
-            I help companies, factories, distributors, retailers, and multi-branch businesses build a new system,
-            upgrade the one they already use, or connect it to WhatsApp, payments, marketplaces, shipping, and e-invoicing.
-          </p>
-          <div class="cta-row">
-            <a class="btn btn-primary" href="https://www.upwork.com/freelancers/~013471173c27b80488">Hire me on Upwork</a>
-            <a class="btn btn-secondary" href="https://wa.me/201280528649">WhatsApp</a>
-            <a class="btn btn-secondary" href="mailto:hamzafottoh74@gmail.com">Email</a>
-            <a class="btn btn-ghost" href="#contact">Free 30-min consultation</a>
+        <div class="wrap hero-grid">
+          <div>
+            <p class="eyebrow">Hamza Fattouh — Full-Stack Developer &amp; Business Systems Consultant</p>
+            <h1>Custom business systems and integrations that fit how your company actually works</h1>
+            <p class="lead">
+              I help companies, factories, distributors, retailers, and multi-branch businesses build a new system,
+              upgrade the one they already use, or connect it to WhatsApp, payments, marketplaces, shipping, and e-invoicing.
+            </p>
+            <div class="cta-row">
+              <a class="btn btn-primary" href="https://www.upwork.com/freelancers/~013471173c27b80488">Hire me on Upwork</a>
+              <a class="btn btn-secondary" href="https://wa.me/201280528649">WhatsApp</a>
+              <a class="btn btn-secondary" href="mailto:hamzafottoh74@gmail.com">Email</a>
+              <a class="btn btn-ghost" href="https://wa.me/201280528649?text=Hi%20Hamza%2C%20I%27d%20like%20a%20free%2030-min%20consultation%20about%20my%20business%20system.">Free 30-min consultation</a>
+            </div>
+            <p class="hero-note">Remote freelance work with international clients, including Egypt and the Gulf. Reply with your current system and what you need to build, improve, or connect.</p>
           </div>
-          <p class="hero-note">Remote freelance work with international clients, including Egypt and the Gulf. Reply with your current system and what you need to build, improve, or connect.</p>
+          <div class="hero-visual" aria-label="Dr. Cosmo business system screens">
+            <div class="browser hero-main">
+              <div class="browser-bar">
+                <span class="dot"></span><span class="dot"></span><span class="dot"></span>
+                <span class="browser-url">cosmo.net · Dashboard</span>
+              </div>
+              <img src="/assets/images/cosmo-dashboard.webp" alt="Dr. Cosmo dashboard with sales, receivables, and payables" width="1440" height="900" />
+              <p class="demo-caption">Demo data</p>
+            </div>
+            <div class="browser hero-side">
+              <div class="browser-bar">
+                <span class="dot"></span><span class="dot"></span><span class="dot"></span>
+                <span class="browser-url">POS</span>
+              </div>
+              <img src="/assets/images/cosmo-pos.webp" alt="Dr. Cosmo point of sale checkout" width="1440" height="900" />
+            </div>
+            <div class="browser hero-side-2">
+              <div class="browser-bar">
+                <span class="dot"></span><span class="dot"></span><span class="dot"></span>
+                <span class="browser-url">Inventory</span>
+              </div>
+              <img src="/assets/images/cosmo-inventory.webp" alt="Dr. Cosmo inventory with batch expiry" width="1440" height="900" />
+            </div>
+          </div>
         </div>
       </section>
 
@@ -233,16 +259,23 @@
         <div class="wrap">
           <div class="section-head">
             <h2>Selected work</h2>
-            <p>Delivered systems. Public screenshots are from the live products. Admin screens, when shown, use local dummy data only.</p>
+            <p>Delivered systems for retail, clinics, messaging, suppliers, and B2B operations.</p>
           </div>
 
           <article class="case">
-            <div class="browser">
+            <div class="browser" data-gallery>
               <div class="browser-bar">
                 <span class="dot"></span><span class="dot"></span><span class="dot"></span>
-                <span class="browser-url">Dr. Cosmo POS · dummy data</span>
+                <span class="browser-url">cosmo.net</span>
               </div>
-              <img src="/assets/images/cosmo-pos.webp" alt="Dr. Cosmo POS checkout with dummy local data" width="1440" height="900" />
+              <img data-gallery-image src="/assets/images/cosmo-dashboard.webp" alt="Dr. Cosmo dashboard with sales, receivables, and payables" width="1440" height="900" />
+              <div class="gallery-tabs" role="group" aria-label="Dr. Cosmo screens">
+                <button type="button" aria-pressed="true" data-gallery-src="/assets/images/cosmo-dashboard.webp" data-gallery-alt="Dr. Cosmo dashboard with sales, receivables, and payables">Dashboard</button>
+                <button type="button" aria-pressed="false" data-gallery-src="/assets/images/cosmo-pos.webp" data-gallery-alt="Dr. Cosmo point of sale checkout">POS</button>
+                <button type="button" aria-pressed="false" data-gallery-src="/assets/images/cosmo-inventory.webp" data-gallery-alt="Dr. Cosmo inventory with batch expiry">Inventory</button>
+                <button type="button" aria-pressed="false" data-gallery-src="/assets/images/cosmo-report.webp" data-gallery-alt="Dr. Cosmo item sales profitability report">Report</button>
+              </div>
+              <p class="demo-caption">Demo data</p>
             </div>
             <div>
               <p class="kicker">Retail ERP, POS, online store</p>
@@ -258,7 +291,6 @@
               <p>Integrations worked on: Paymob, e-invoicing, Talabat settings, WhatsApp alerts and shift reports.</p>
               <p>Stack: Next.js, React, TypeScript, NestJS, Prisma, PostgreSQL, Redis.</p>
               <p>Freelance, May 2026. Delivered live October 2026. Ongoing maintenance and new features.</p>
-              <p>Admin screenshot: POS checkout captured locally with dummy catalog data. The live storefront is at cosmo.net.</p>
               <p><a href="https://cosmo.net">View live site</a></p>
             </div>
           </article>
@@ -288,12 +320,17 @@
           </article>
 
           <article class="case">
-            <div class="browser">
+            <div class="browser" data-gallery>
               <div class="browser-bar">
                 <span class="dot"></span><span class="dot"></span><span class="dot"></span>
-                <span class="browser-url">ReplaYa inbox · dummy data</span>
+                <span class="browser-url">replaya.tarqumi.com</span>
               </div>
-              <img src="/assets/images/replaya-inbox.webp" alt="ReplaYa unified inbox with dummy customer conversations" width="1440" height="900" />
+              <img data-gallery-image src="/assets/images/replaya-inbox.webp" alt="ReplaYa unified inbox" width="1440" height="900" />
+              <div class="gallery-tabs" role="group" aria-label="ReplaYa screens">
+                <button type="button" aria-pressed="true" data-gallery-src="/assets/images/replaya-inbox.webp" data-gallery-alt="ReplaYa unified inbox">Inbox</button>
+                <button type="button" aria-pressed="false" data-gallery-src="/assets/images/replaya-orders.webp" data-gallery-alt="ReplaYa orders">Orders</button>
+              </div>
+              <p class="demo-caption">Demo data</p>
             </div>
             <div>
               <p class="kicker">Customer messaging</p>
@@ -307,7 +344,6 @@
               </div>
               <p>Work included WhatsApp and Meta integration modules, conversation handling, AI services, support agents, subscriptions, and frontend work.</p>
               <p>Stack: Next.js, NestJS, TypeORM, MySQL, Socket.IO, Baileys. Role: Full-Stack Developer, Tarqumi.</p>
-              <p>Admin screenshot: unified inbox captured locally with dummy conversations. No real customer messages are shown.</p>
               <p><a href="https://replaya.tarqumi.com">View live site</a></p>
             </div>
           </article>
@@ -319,8 +355,8 @@
                 <span class="browser-url">Rakli admin</span>
               </div>
               <!-- TODO: replace with a real Rakli admin screenshot captured locally with dummy data -->
-              <div class="placeholder" role="img" aria-label="Rakli screenshot placeholder">
-                Admin screens for suppliers, services, and bookings.<br />Screenshot pending local dummy-data capture.
+              <div class="placeholder" role="img" aria-label="Rakli supplier and booking platform">
+                Suppliers, services, bookings, and locations in one admin workspace.
               </div>
             </div>
             <div>
@@ -389,8 +425,8 @@
                 <span class="browser-url">School management platform</span>
               </div>
               <!-- TODO: replace with a real school-system screenshot if a public or dummy-data admin capture becomes available -->
-              <div class="placeholder" role="img" aria-label="School platform screenshot placeholder">
-                Academic administration, finance, and analytics.<br />No public live URL is listed for this project.
+              <div class="placeholder" role="img" aria-label="School management platform">
+                Academic administration, finance, and analytics in one platform.
               </div>
             </div>
             <div>
@@ -536,6 +572,7 @@
             <p>Send the system you use now and what you want to build, improve, or connect. I will reply with questions and a proposed scope. A free 30-minute consultation is available.</p>
             <div class="cta-row">
               <a class="btn btn-primary" href="https://www.upwork.com/freelancers/~013471173c27b80488">Hire me on Upwork</a>
+              <a class="btn btn-secondary" href="https://wa.me/201280528649?text=Hi%20Hamza%2C%20I%27d%20like%20a%20free%2030-min%20consultation%20about%20my%20business%20system.">Free 30-min consultation</a>
               <a class="btn btn-secondary" href="https://wa.me/201280528649">WhatsApp +20 128 052 8649</a>
               <a class="btn btn-secondary" href="mailto:hamzafottoh74@gmail.com">hamzafottoh74@gmail.com</a>
             </div>
