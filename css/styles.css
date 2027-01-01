@@ -60,6 +60,7 @@ body {
   background: var(--bg);
   line-height: 1.6;
   font-size: 16px;
+  padding-bottom: 72px;
 }
 
 img {
@@ -570,8 +571,8 @@ td {
   text-decoration: none;
   font-weight: 700;
   border-radius: 999px;
-  min-height: 52px;
-  padding: 0 16px;
+  min-height: 48px;
+  padding: 0 14px;
   display: inline-flex;
   align-items: center;
   gap: 8px;
