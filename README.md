@@ -18,6 +18,12 @@ GitHub Pages for this user site is currently set to deploy from the `main` branc
 
 A GitHub Actions workflow is also included at `.github/workflows/pages.yml`. If you prefer Actions as the Pages source, set **Settings → Pages → Build and deployment → Source** to **GitHub Actions**.
 
+## Profile photo
+
+The hero avatar and the About section both use one file: `assets/profile.jpg`.
+
+Replace that file with a square portrait. A recommended size is 800×800 pixels, saved as JPG or WebP. Keep the filename `assets/profile.jpg` so both places update together. The current file is a neutral initials placeholder.
+
 ## Screenshots
 
 - Public product screenshots were captured from the live sites.
